@@ -64,7 +64,7 @@ corepack pnpm run check     # Lint・型検査・テストをまとめて実行
 corepack pnpm run build     # 本番ビルド
 ```
 
-コミット前にはHuskyとlint-stagedでBiomeが実行されます。チェックとGitフックはCorepack経由で、プロジェクトで指定したpnpmを使います。テストツールの依存関係はVite 8.3.6を指定し、esbuildは脆弱性修正版の0.28.1以降を使うようpnpmのoverrideを設定しています。TypeScript 7にはJavaScriptのコンパイラAPIがないため、`next build` の型チェックはNext.jsの既定どおり `tsc` コマンドで行います（`experimental.useTypeScriptCli` を `false` にしないでください）。Node.js 22.22.1以上はlint-staged 17の要件です。
+コミット前にはHuskyとlint-stagedでBiomeが実行されます。チェックとGitフックはCorepack経由で、プロジェクトで指定したpnpmを使います。テストツールの依存関係はVite 8.3.7を指定し、esbuildは脆弱性修正版の0.28.1以降を使うようpnpmのoverrideを設定しています。TypeScript 7にはJavaScriptのコンパイラAPIがないため、`next build` の型チェックはNext.jsの既定どおり `tsc` コマンドで行います（`experimental.useTypeScriptCli` を `false` にしないでください）。Node.js 22.22.1以上はlint-staged 17の要件です。
 
 ### 環境変数
 
